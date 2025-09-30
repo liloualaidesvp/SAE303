@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carte Auvergne-Rhône-Alpes</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Feuille de style Leaflet -->
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""/>
+
+  <!-- Script Leaflet -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+          crossorigin=""></script>
+</head>
+<body>
+  <div style="text-align: center;">
+    <img src="images/bannière.jpg" class="banner">
+  </div>
+ 
+  <h1>IS GOING TO THE MOVIES STILL A LOCAL PASTIME ?</h1>
+  <p>The cinema has never had a privileged place in French society. France is, of course, the land where cinema was invented by the Lumière brothers in Lyon in the late 19th century. For many, going to the movies is not just entertainment: it is a social ritual, cultural practice, and sometimes even a way of belonging to a group. But even where love for the cinema is pervasive, access to the cinema is not equal.
+
+Auvergne-Rhône-Alpes, from Massif Central to Alps, accessibility of cultural infrastructure is largely geographically determined. Multicinemas are present in cities such as Lyon, Grenoble, or Clermont-Ferrand, and rural residents typically have to endure long journeys and limited choice. The difference leads us back to a simple question: what are the differences in cinema accessibility for rural and city residents, exactly? And what does the future hold for cultural life in the region?</p>
+
+<p><b>The Role of Big Cities</b>
+
+Cities are the pillars of the regional cinema network. The figures are self-explanatory: the Auvergne-Rhône-Alpes largest cities have 78 cinemas, followed by medium cities with 65. Multiplexes are the most prevalent in these cities, offering locals dozens of daily screenings, instantaneous access to releases, and variety of genres from Hollywood productions to European movies.
+
+In Lyon, where cinema was invented, cinema culture is also very vibrant. In addition to multiplexes like Pathé or UGC, the city boasts independent cinemas like the Institut Lumière, which specializes in film heritage, and arthouse cinemas focusing on cultural diversity. Grenoble and Clermont-Ferrand are going the same way, alternating between large chains and independents.
+
+To better illustrate this concentration, our interactive map highlights urban centers with colored points. On the map, big city cinemas are marked in one color, showing the density of theaters and the easy accessibility for residents. This visual representation reinforces the idea that geography conditions both the frequency of cinema visits and the richness of cultural experience.</p>
+ <main class="wrapper"> <!--pour appliquer des marges, des largeurs ou centrer le contenu qui est la map -->
+    <div id="map"></div>
+
+  <!-- Boutons pour naviguer entre les grandes villes (tutoriel lié à leaflet sur un forum -> INTERACTION) -->
+  <div id="buttons" style="margin-top: 10px; text-align: left;"> <!--INTERACTION-->
+    <button data-lat="45.75" data-lon="4.85" data-zoom="12">Lyon</button> 
+    <button data-lat="45.76" data-lon="3.09" data-zoom="12">Clermont-Ferrand</button>
+    <button data-lat="45.18" data-lon="5.72" data-zoom="12">Grenoble</button>
+    <button data-lat="45.44" data-lon="4.39" data-zoom="12">Saint-Étienne</button>
+    <!-- Bouton pour réinitialiser la vue -->
+      <button id="resetMap">reset the map</button> <!--INTERACTION DIFFERENTE-->
+  </div> 
+  
+
+  <!--script JS (chargé en dernier, après la carte et les boutons) -->
+  <script src="js/script.js"></script>
+
+<p>To better illustrate this distribution between urban and rural areas, the graph below highlights the number of cinemas by type of territory.</p>
+
+<img src="images/GRAPHHSAE.jpg" alt="graph" class="graph"> 
+
+
+  <p><b>Rural Areas Left Behind</b>
+
+The situation is completely different in countryside towns. There are 73 cinemas in small towns, rural towns relatively cut off from one another have 63, and in the remotest corner are a meager 5. Although there are still community cinemas in certain villages, they face challenges: lack of funds, volunteer shortages, and sparse crowds.
+
+Attending the cinema is inconvenient for most of the inhabitants. The show might be held only once or twice a week, sometimes with no new titles. One village inhabitant of Ardèche explains: “To watch the newest box office movie, I have to drive more than 40 minutes.”
+
+On the interactive map, these rural and isolated cinemas appear in a different color, contrasting strongly with the dense clusters in urban areas. This contrast makes visible the so-called “cinema deserts” and underlines the gap between countryside and city dwellers.</p>
+
+<p><b>Cultural Changes and Cultural Issues</b>
+
+The cinema landscape in Auvergne-Rhône-Alpes has undergone profound changes over the last two decades. Small independent cinemas have closed one after another, unable to compete with the resources and visibility of multiplex chains like Pathé, UGC, and CGR. These closures are especially significant in rural areas, where a single cinema might have been the only cultural hub for miles around.
+
+This transformation impacts cultural diversity directly. Multiplexes prefer films with guaranteed audiences—blockbusters, family comedies, or action films—while more fragile content like art-house cinema, documentaries, or local films struggles to find space.
+
+Festivals like the Clermont-Ferrand International Short Film Festival or the Annecy International Animation Festival help to restore balance, offering rural and urban residents the chance to discover alternative works. But as our map makes clear, these events do not solve the everyday accessibility gap revealed by the uneven distribution of cinemas.</p>
+
+<p><b>People's Experience</b>
+
+All these differences in urban and rural access to the cinema are lived day in, day out.
+
+Urban residents have easy access, plenty of films to choose from, and flexible showtimes.
+
+Rural residents face long journeys and limited options. For a family in Haute-Loire or Cantal, attending the cinema can mean dedicating an entire evening, planning around schedules, and returning home late.
+
+Streaming has softened the inequality, but as the map and the testimonies show, the communal experience of a theater is still tied to geography.</p>
+
+<p>The cinema remains one of the most popular entertainment pursuits among residents throughout Auvergne-Rhône-Alpes, though it is not available to all. With the abundance of large towns comes some underlying question: how do we keep the small cinema theaters alive? How do we ensure cultural diversity for the whole region and not just town centers?
+
+Alternatives could involve more public investment, targeted pro-community cinema policies, and mobile forms of enterprise like traveling cinemas. These measures would help reduce the imbalance visible on the interactive map, ensuring that cinema, as both art and social practice, remains a shared cultural right for all residents, wherever they live.</p>
+<footer>
+All rights reserved. © 2025 Associated Newspapers Limited. <!--meme footer que sur le site du journal-->
+</footer>
+</body>
+</html>

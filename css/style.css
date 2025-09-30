@@ -1,0 +1,91 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #222;
+  background-color: #fafafa;
+}
+p {/* Paragraphe sous le titre */
+  text-align: center;
+  line-height: 1.6;
+  margin: 20px auto;
+  max-width: 800px;
+  font-size: 16px;
+}
+h1 { /* Titre principal */
+  text-align: center;
+  margin: 30px 20px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* Conteneur global (optionnel) */
+.wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Carte centrée, pleine largeur jusqu’à la wrapper */
+#map {
+  width: 100%;
+  height: 600px;  /* tu peux ajuster à hauteur fixe ou responsive */
+  margin: 20px auto;
+  border: 2px solid #ddd;
+}
+.banner {
+  width: 50%;
+  max-height: 300px;/* limite la hauteur */
+  object-fit: cover;/* recadre proprement si l’image est trop grande */
+  display: block;
+  margin: 0 auto;
+}
+
+/* Boutons sous la carte */
+#buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;/* espace entre les boutons */
+  margin: 20px 0;/* espace au-dessus et en-dessous */
+}
+#buttons button {/* style des boutons */
+  padding: 10px 16px;
+  font-size: 14px;
+  border: 1px solid #888;
+  background-color: #fff;
+  color: #333;
+  border-radius: 4px;
+}
+
+.graph {
+  max-width: 600px;  /* limite la largeur max */
+  width: 100%;       /* responsive : s’adapte aux petits écrans */
+  height: auto;      /* garde les proportions */
+  display: block;    /* évite les débordements */
+  margin: 20px auto; /* centre l’image */
+}
+/* Footer dans le meme style et meme texte que celui du site du journal */
+footer {
+  background-color: #f8f8f8;
+  color: #555;
+  text-align: center;
+  padding: 20px 10px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+/* Pour que le contenu prenne toute la page jusqu’au footer */
+body {
+  display: flex;
+  flex-direction: column;
+}
+main {/* main prend tout l’espace restant */
+  flex: 1;
+}
